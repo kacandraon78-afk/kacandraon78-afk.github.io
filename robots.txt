@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kacandraon78-afk.github.io/sitemap.xml
